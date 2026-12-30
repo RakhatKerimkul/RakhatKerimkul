@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Rakhat Kerimkul, Software Engineer in Hong Kong" width="100%">
+<img src="assets/header.svg" alt="Rakhat Kerimkul, Tech Lead in Hong Kong" width="100%">
 
 ### About me
 
