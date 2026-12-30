@@ -7,15 +7,6 @@ My background combines software engineering with data analytics and business eco
 
 - 🎓 **MSc in Data Analytics and Business Economics**, Hong Kong Baptist University
 - 💻 **BSc in Software Engineering**, International Information Technology University, Kazakhstan
-- 🌍 I speak English and Russian
-
-### Selected work
-
-| Project | What I did | Stack |
-| --- | --- | --- |
-| [**EMC Hub**](https://emchub.com.hk) | Designed and built the timebanking module: workflows, database schema and transaction logic | TypeScript, React, Express, PostgreSQL |
-| [**WestBridge**](https://westbridge.hk) | Designed, built and shipped the website of an education consultancy | React, TypeScript, Tailwind CSS |
-| **BalaGuide** | Built dashboards, analytics, scheduling and attendance in a team of four | React, Node.js, PostgreSQL |
 
 ### Tech stack
 
