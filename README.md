@@ -13,3 +13,10 @@ My background combines software engineering with data analytics and business eco
 <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nodejs,express,spring,tailwind&perline=9" alt="TypeScript, JavaScript, Python, Java, React, Node.js, Express, Spring Boot, Tailwind CSS">
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,aws,docker,git,postman,figma&perline=9" alt="PostgreSQL, MySQL, Redis, MongoDB, AWS, Docker, Git, Postman, Figma">
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RakhatKerimkul/RakhatKerimkul/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/RakhatKerimkul/RakhatKerimkul/output/snake.svg" alt="Snake eating my GitHub contribution graph" width="100%">
+</picture>
